@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "meat_golem",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "meat_golem:meat": {
+      "textures": "textures/items/meat_golem/meat"
+    }
+  }
+}

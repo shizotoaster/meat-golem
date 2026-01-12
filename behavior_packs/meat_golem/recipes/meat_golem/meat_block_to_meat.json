@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "meat_golem:meat_block_to_meat"
+    },
+    "tags": ["crafting_table"],
+    "group": "meat_golem",
+    "ingredients": [
+      {
+        "item": "meat_golem:meat_block"
+      }
+    ],
+    "result": {
+      "item": "meat_golem:meat",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "meat_golem:meat"
+      }
+    ]
+  }
+}

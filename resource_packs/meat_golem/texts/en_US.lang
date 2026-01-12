@@ -1,0 +1,9 @@
+meat_golem:itemGroup.name.meat=§4Meat§r
+tile.meat_golem:meat_block.name=§4Meat Block§r
+item.meat_golem:meat=§4Meat§r
+meat_golem.yuck_consumption.1=§4I feel dizzy...§r
+meat_golem.yuck_consumption.2=§4Yuck. What an awful taste§r
+meat_golem.yuck_consumption.3=§4Why do I keep eating this?§r
+meat_golem.yuck_consumption.4=§f§kM§r§4M§f§kE§r§4O§f§kA§r§4R§f§kT§r§4E§f§k8§r
+entity.meat_golem:meat_golem.name=§4Meat Golem
+item.spawn_egg.entity.meat_golem:meat_golem.name=§4Meat Golem Spawn Egg§r

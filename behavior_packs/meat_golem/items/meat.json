@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:item": {
+    "description": {
+      "identifier": "meat_golem:meat",
+      "menu_category": {
+        "category": "nature",
+        "group": "meat_golem:itemGroup.name.meat"
+      }
+    },
+    "components": {
+      "minecraft:tags": {
+        "tags": ["minecraft:is_food", "minecraft:is_meat"]
+      },
+      "minecraft:icon": "meat_golem:meat",
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation_modifier": 0.6
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 2
+      },
+      "minecraft:use_animation": "eat",
+      "meat_golem:yuck": {}
+    }
+  }
+}

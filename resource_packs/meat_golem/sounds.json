@@ -1,0 +1,25 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "meat_golem:meat_golem": {
+        "volume": 1,
+        "pitch": [0.8, 1],
+        "events": {
+          "ambient": {
+            "sound": "meat_golem.breathe",
+            "volume": 1.6
+          },
+          "hurt": {
+            "sound": "meat_golem.breathe",
+            "pitch": 1.3,
+            "volume": 3.5
+          },
+          "death": {
+            "sound": "meat_golem.death",
+            "volume": 3.5
+          }
+        }
+      }
+    }
+  }
+}

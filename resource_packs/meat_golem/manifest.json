@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Meat Golem",
+        "description": "Your best friend. Forever.",
+        "uuid": "117180f0-8e0c-473f-b8df-0c96909f2c0e",
+        "min_engine_version": [ 1, 21, 130 ],
+        "version": [ 1, 0, 0 ]
+    },
+    "modules": [
+        {
+            "description": "",
+            "type": "resources",
+            "uuid": "e52a69d2-43ba-49c7-bb07-a9b75fa4b724",
+            "version": [ 1, 0, 0 ]
+        }
+    ]
+}

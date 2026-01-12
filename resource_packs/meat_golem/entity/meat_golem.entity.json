@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "meat_golem:meat_golem",
+      "min_engine_version": "1.21.100",
+      "geometry": {
+        "default": "geometry.meat_golem.golem"
+      },
+      "textures": {
+        "default": "textures/entity/meat_golem/meat_golem"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "animations": {
+        "look_at_target": "animation.meat_golem.look_at_target",
+        "walk": "animation.meat_golem.walk",
+        "move": "animation.meat_golem.move",
+        "attack": "animation.meat_golem.attack",
+        "arm_controller": "controller.animation.meat_golem.arm_movement"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.modified_tcos0 = Math.clamp(((Math.cos(query.modified_distance_moved * 13.5) * Math.min(query.modified_move_speed, 0.6) / variable.gliding_speed_value) * 25.0), -12.5, 12.5);"
+        ],
+        "animate": ["look_at_target", "arm_controller", { "walk": "q.modified_move_speed" }]
+      },
+      "render_controllers": ["controller.render.meat_golem.golem"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.100",
+  "sound_definitions": {
+    "meat_golem.breathe": {
+      "category": "ambient",
+      "sounds": [
+        "sounds/entity/meat_golem/breath0",
+        "sounds/entity/meat_golem/breath1",
+        "sounds/entity/meat_golem/breath2"
+      ]
+    },
+    "meat_golem.death": {
+      "category": "ambient",
+      "sounds": ["sounds/entity/meat_golem/death"]
+    }
+  }
+}

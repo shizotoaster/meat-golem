@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.meat_golem.golem": {
+      "geometry": "geometry.default",
+      "textures": ["texture.default"],
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": true,
+          "pumpkin": "q.mark_variant"
+        }
+      ]
+    }
+  }
+}

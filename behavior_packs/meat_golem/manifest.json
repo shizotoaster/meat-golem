@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Meat Golem",
+    "description": "Your best friend. Forever.",
+    "uuid": "541176f9-8b21-49b1-947d-fac2235d10f7",
+    "min_engine_version": [1, 21, 130],
+    "version": [1, 0, 0]
+  },
+  "modules": [
+    {
+      "description": "",
+      "type": "data",
+      "uuid": "1055b41e-cd82-495f-822a-d8a9bc19ca54",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "",
+      "type": "script",
+      "entry": "scripts/main.js",
+      "language": "javascript",
+      "uuid": "bf39ed9c-b8a3-4d17-b9f0-19e7e2f4511d",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.4.0"
+    }
+  ]
+}
